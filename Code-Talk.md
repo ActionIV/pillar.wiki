@@ -1,0 +1,1 @@
+Note to self about targeting:  it would be helpful to create lists of all Players + NPCs. Just the names should be fine. Sort by Position attribute. That will allow targeting to be done more easily instead of looping through all actors again. Make it retrievable at the class level, similar to the Actor "names" list.
