@@ -4,4 +4,5 @@ Need to divide the code more functionally, allowing for multiple battles to be m
 
 Consider breaking each status into its own category instead of creating another list for status tracking. It would allow for easier hierarchy (death > stone > stun > conf, and so on) and allow for isPoisoned() style functions.
 
-Need to be able to reference target information more easily. How? What tracking device to use?
+Need to do status checking before launching attacks, both on the attacker and the target (if target is STON or DEAD, don't attack).
+
