@@ -5,3 +5,5 @@ Need to divide the code more functionally, allowing for multiple battles to be m
 Need to do status checking before launching attacks, both on the attacker and the target (if target is STON or DEAD, don't attack).
 
 Go to 6AAD to see hit chance code. Need to incorporate eventually.
+
+Make sure to continue to allow for manual targets and commands from monsters. Revisit code to validate that the code isn't just written for PCs and not monsters.
