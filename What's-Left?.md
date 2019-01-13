@@ -8,6 +8,7 @@ v1.0
 * Accounting for elements on attacks
 * Elemental resistances
 * Counter abilities (counters, reflects, nullifiers)
+* Player retargeting if legal target is lost mid-round (or does the action get skipped?)
 
 v1.1
 * Print character sheets
