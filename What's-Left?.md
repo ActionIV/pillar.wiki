@@ -9,6 +9,7 @@ v1.0
 * Elemental resistances
 * Counter abilities (counters, reflects, nullifiers)
 * Player retargeting if legal target is lost mid-round (or does the action get skipped?)
+* Surprise / Warning
 
 v1.1
 * Print character sheets
