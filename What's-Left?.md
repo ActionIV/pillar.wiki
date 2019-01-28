@@ -1,7 +1,7 @@
 v1.0
 * Write to Excel
 * End battle calculations (gold, meat, stats, skills)
-* Status attacks (group, all)
+* Status attacks (all)
 * Impact of all status effects
 * Dealing with additional effects (e.g. barriers from shields)
 * Critical hits
