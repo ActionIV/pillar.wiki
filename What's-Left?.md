@@ -4,8 +4,7 @@ v1.0
 * Status attacks (all)
 * Impact of all status effects
   - No damage to STON characters
-  - Remove all other afflictions when STUN or STON take effect
-  - Poison reduces STR by half for calculation purposes
+  - Poison reduces STR by half for counterattack calculation purposes
 * Dealing with additional effects (e.g. barriers from shields)
 * Critical hits
 * Accounting for elements on attacks (weaknesses, increased damage)
