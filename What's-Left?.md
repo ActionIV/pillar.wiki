@@ -16,6 +16,3 @@ v1.0
 
 v1.1
 * Print character sheets
-* Rebuild resist approach. Execute it after skills are determined, add it to the class as a list (like targets), and update the formula to look for both that list and the barriers, then calculate against that. Will remove hundreds of loops per battle
-  - BuildResistances takes the beginning of CheckResistances to build resists immediately after skills are pulled from the sheet. Should not require attacker command info
-  - Revise CheckResistances to run against attacker command and the defender's resist list. Add barrier in (and run complete evaluation of the barrier as well)
