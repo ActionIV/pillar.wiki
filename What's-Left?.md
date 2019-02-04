@@ -5,9 +5,9 @@ v1.0
 * Impact of all status effects
   - No damage to STON characters
   - Poison reduces STR by half for counterattack calculation purposes
-* Dealing with additional effects (e.g. barriers from shields)
+* Dealing with Effects column (shield is done)
 * Critical hits
-* Accounting for elements on attacks (weaknesses, increased damage)
+* Accounting for elements on attacks (weaknesses, increased damage) - leave X-traits alone? Meaning don't convert in resist chart?
 * Counter abilities (counters, reflects, nullifiers)
 * PC actions are ineffective if target is gone
 * Surprise / Warning
