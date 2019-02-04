@@ -13,6 +13,8 @@ v1.0
 * Surprise / Warning
 * Running
 * Weighted (i.e. front-most) vs equal (i.e. random target) attacks
+* Rebuild resist approach. Execute it after skills are determined, add it to the class as a list, and update the formula
+  to look for both that list and the barriers, then calculate against that. Will remove hundreds of loops per battle
 
 v1.1
 * Print character sheets
