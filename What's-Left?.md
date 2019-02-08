@@ -3,7 +3,6 @@ v1.0
 * End battle calculations (gold, meat, stats, skills)
 * Status attacks (all)
 * Impact of all status effects
-  - No damage to STON characters
   - Poison reduces STR by half for counterattack calculation purposes
 * Dealing with Effects column (shield is done)
 * Critical hits
