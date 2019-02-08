@@ -11,7 +11,6 @@ v1.0
 * PC actions are ineffective if target is gone
 * Surprise / Warning
 * Running
-* Weighted (i.e. front-most) vs equal (i.e. random target) attacks
 
 v1.1
 * Print character sheets
