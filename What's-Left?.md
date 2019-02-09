@@ -14,3 +14,4 @@ v1.0
 
 v1.1
 * Print character sheets
+* Allow for reloading battles mid-sim. This will facilitate changing commands (and participants) between rounds and without needing to exit the sim entirely
