@@ -11,9 +11,13 @@ v1.0
 * Surprise / Warning
 * Running
 * Rework stats so base stats are on "Players" sheet and simulator calculates current stats based on equipment?
-* Add usage counts to character sheet. Decrement used abilities at end of round
+* Command usage
+  - Add usage counts to character sheet
+  - Decrement used abilities at end of round
+  - Seems enemies don't decrement skills when used. Probably okay to leave as-is
 
 v1.1
 * Print character sheets
 * Allow for reloading battles mid-sim. This will facilitate changing commands (and participants) between rounds and without needing to exit the sim entirely
 * Monster evolution calculator
+* Throw error if player uses an ability with 0 uses
