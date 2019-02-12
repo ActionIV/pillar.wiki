@@ -11,6 +11,7 @@ v1.0
 * Surprise / Warning
 * Running
 * Rework stats so base stats are on "Players" sheet and simulator calculates current stats based on equipment?
+* Add usage counts to character sheet. Decrement used abilities at end of round
 
 v1.1
 * Print character sheets
