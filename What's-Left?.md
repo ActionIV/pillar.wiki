@@ -4,6 +4,7 @@ v1.0
 * Status attacks (all)
 * Impact of all status effects
   - Poison reduces STR by half for counterattack calculation purposes
+  - Random skill and targeting when Confused
 * Dealing with Effects column (shield is done)
 * Critical hits
 * Counter abilities (counters, reflects, nullifiers)
