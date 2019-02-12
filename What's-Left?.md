@@ -8,6 +8,7 @@ v1.0
 * Dealing with Effects column (shield is done)
 * Critical hits
 * Counter abilities (counters, reflects, nullifiers)
+* Martial Arts
 * PC actions are ineffective if target is gone
 * Surprise / Warning
 * Running
