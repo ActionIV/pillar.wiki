@@ -4,7 +4,6 @@ v1.0
 * Impact of all status effects
   - Poison reduces STR by half for counterattack calculation purposes
   - Random skill and targeting when Confused
-  - Is the formula for InflictCondition correct? What is supposed to be the base chance?
 * Dealing with Effects column (shield is done)
 * Critical hits
 * Counter abilities (counters, reflects, nullifiers)
@@ -23,3 +22,4 @@ v1.1
 * Allow for reloading battles mid-sim. This will facilitate changing commands (and participants) between rounds and without needing to exit the sim entirely
 * Monster evolution calculator
 * Throw error if player uses an ability with 0 uses
+* Consider adding a block property to the Actor class that is set when a shield or blocking skill is used. Check would then be against a defender stat instead of needing to dig through command logic during another character's turn. It would reset at the end of a round
