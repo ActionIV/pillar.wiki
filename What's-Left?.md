@@ -23,4 +23,3 @@ v1.1
 * Monster evolution calculator
 * Throw error if player uses an ability with 0 uses
 * Consider adding a block property to the Actor class that is set when a shield or blocking skill is used. Check would then be against a defender stat instead of needing to dig through command logic during another character's turn. It would reset at the end of a round
-* Get rid of Type / Family on character sheet. Have PCs get looked up in the Monsters table for Family based on Class
