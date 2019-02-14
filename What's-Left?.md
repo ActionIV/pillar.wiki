@@ -23,3 +23,4 @@ v1.1
 * Monster evolution calculator
 * Throw error if player uses an ability with 0 uses
 * Consider adding a block property to the Actor class that is set when a shield or blocking skill is used. Check would then be against a defender stat instead of needing to dig through command logic during another character's turn. It would reset at the end of a round
+* Rework sim to remove "Player" and "Enemy". Restructure to use "not my party" and allow for multiple parties. Key to having multi-front battles and PvP (though PvP might still be functional based on targeting)
