@@ -7,7 +7,6 @@ v1.0
 * Critical hits
 * Counter abilities (counters, reflects, nullifiers)
 * Martial Arts
-* PC actions are ineffective if target is gone
 * Surprise / Warning
 * Running
 * Command usage
@@ -23,3 +22,4 @@ v1.1
 * Consider adding a block property to the Actor class that is set when a shield or blocking skill is used. Check would then be against a defender stat instead of needing to dig through command logic during another character's turn. It would reset at the end of a round
 * Rework sim to remove "Player" and "Enemy". Restructure to use "not my party" and allow for multiple parties. Key to having multi-front battles and PvP (though PvP might still be functional based on targeting)
 * Rework stats so base stats are on "Players" sheet and simulator calculates current stats based on equipment?
+* Does Reflect become a property like Block?
