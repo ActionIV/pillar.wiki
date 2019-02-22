@@ -3,6 +3,10 @@ v1.0
 * End battle calculations (gold, meat, stats, skills)
 * Impact of all status effects
   - Poison reduces STR by half for counterattack calculation purposes
+* Missing combat sets from existing target types
+  - Martial Arts
+  - Bows
+  - Rolling hit on some Ranged Group attacks
 * Dealing with Effects column (shield is done)
 * Critical hits
 * Counter abilities
