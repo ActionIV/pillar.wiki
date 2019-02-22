@@ -5,7 +5,7 @@ v1.0
   - Poison reduces STR by half for counterattack calculation purposes
 * Dealing with Effects column (shield is done)
 * Critical hits
-* Counter abilities (counters, reflects, nullifiers)
+* Counter abilities
 * Martial Arts
 * Surprise / Warning
 * Running
