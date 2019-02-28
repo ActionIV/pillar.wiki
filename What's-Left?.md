@@ -25,4 +25,5 @@ v1.1
 * Rework sim to remove "Player" and "Enemy". Restructure to use "not my party" and allow for multiple parties. Key to having multi-front battles and PvP (though PvP might still be functional based on targeting)
 * Rework stats so base stats are on "Players" sheet and simulator calculates current stats based on equipment?
   - Spreadsheet now does the work
-* Does Reflect become a property like Block?
+* Split Family into its own field on the "Weapon" sheet?
+  - Similarly, allow for multi-element attacks?
