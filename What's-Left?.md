@@ -1,4 +1,4 @@
-v1.0
+## v1.0
 * Write to Excel
 * End battle calculations (gold, meat, stats, skills)
 * Impact of all status effects
@@ -16,7 +16,7 @@ v1.0
   - Decrement used abilities at end of round
   - Seems enemies don't decrement skills when used. Probably okay to leave as-is
 
-v1.1
+## v1.1
 * Print character sheets
 * Allow for reloading battles mid-sim. This will facilitate changing commands (and participants) between rounds and without needing to exit the sim entirely
 * Monster evolution calculator
