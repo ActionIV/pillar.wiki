@@ -1,5 +1,4 @@
 ## v1.0
-* Write to Excel
 * End battle calculations (gold, meat, stats, skills)
 * Impact of all status effects
   - Poison reduces STR by half for counterattack calculation purposes
