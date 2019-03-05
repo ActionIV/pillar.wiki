@@ -8,6 +8,7 @@
   - Rolling hit on some Ranged Group attacks
 * Dealing with Effects column (shield is done)
 * Critical hits
+* MAGI
 * Surprise / Warning
 * Running
 * Command usage
