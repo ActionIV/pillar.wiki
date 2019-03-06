@@ -9,7 +9,6 @@
 * Dealing with Effects column (shield is done)
 * Critical hits
 * MAGI
-* Surprise / Warning
 * Running
 * Command usage
   - Add usage counts to character sheet
