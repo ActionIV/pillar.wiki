@@ -11,6 +11,8 @@
   - Add usage counts to character sheet
   - Decrement used abilities at end of round
   - Seems enemies don't decrement skills when used. Probably okay to leave as-is
+* Bugs
+  - Confused character erects a shield barrier if a shield is the confused command prior to regaining sanity in that round. Comes from changing logic to allow barriers to occur at the beginning of a round instead of upon acting
 
 ## v1.1
 * Print character sheets
