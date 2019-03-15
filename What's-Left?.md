@@ -6,6 +6,7 @@
 * Dealing with Effects column (shield is done)
 * Critical hits
 * MAGI
+  - Only command MAGI left. All stat and elemental MAGI work
 * Running
 * Command usage
   - Add usage counts to character sheet
