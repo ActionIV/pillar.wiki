@@ -14,6 +14,7 @@
   - Seems enemies don't decrement skills when used. Probably okay to leave as-is
 * Bugs
   - Confused character erects a shield barrier if a shield is the confused command prior to regaining sanity in that round. Comes from changing logic to allow barriers to occur at the beginning of a round instead of upon acting
+  - Clearing the command for a "regained sanity" character and replacing it with their initial command isn't working. This is only a problem for auto-rounds and can be managed with an input, but sucks for Surprise rounds since that uses the same logic
 
 ## v1.1
 * Print character sheets
