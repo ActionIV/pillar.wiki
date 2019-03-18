@@ -28,4 +28,5 @@
 * Rework stats so base stats are on "Players" sheet and simulator calculates current stats based on equipment?
   - Spreadsheet now does the work
 * Split Family into its own field on the "Weapon" sheet?
-  - Similarly, allow for multi-element attacks?
+  - Similarly, allow for multi-element attacks? [Already can using the "contains" string logic with some rewriting]
+* Random encounter generator - or is that a separate file altogether?
