@@ -4,9 +4,13 @@
 * Blindness also reduces AGL-based Damage (loss of precision in the attack)
 * If paralyzed or asleep, AGL = 0
 * No Race bonus to gun and cannon damage for Robots
+* Bows add Str as a random component to damage
 
 # Considerations
 * Ranged group attacks never miss and can't be blocked. Should this be changed?
 * STR-based Counter has no random component. Add one?
 * Create debuffs that do damage (Sand doing Quake damage + debuff Agl?)
 * Create status attacks that do damage (Ink doing damage + blind?)
+* STR weapons use STR for accuracy
+* STR reqs on armor
+* Accessories as a human benefit (due to inventory space)
