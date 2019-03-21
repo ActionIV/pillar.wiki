@@ -3,6 +3,7 @@
 * Shields - barriers activate at the start of a round instead of on action. Causing a bug, currently...
 * Blindness also reduces AGL-based Damage (loss of precision in the attack)
 * If paralyzed or asleep, AGL = 0
+* No Race bonus to gun and cannon damage for Robots
 
 # Considerations
 * Ranged group attacks never miss and can't be blocked. Should this be changed?
