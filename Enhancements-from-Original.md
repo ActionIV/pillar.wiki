@@ -7,3 +7,5 @@
 # Considerations
 * Ranged group attacks never miss and can't be blocked. Should this be changed?
 * STR-based Counter has no random component. Add one?
+* Create debuffs that do damage (Sand doing Quake damage + debuff Agl?)
+* Create status attacks that do damage (Ink doing damage + blind?)
