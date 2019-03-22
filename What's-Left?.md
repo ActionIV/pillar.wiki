@@ -3,11 +3,9 @@
 * Missing combat sets from existing target types
   - Martial Arts
   - Rolling hit on some Ranged Group attacks
-* Dealing with Effects column (shield is done)
-* Critical hits
+* Dealing with Effects column (Erase, Steal, Critical)
 * MAGI
-  - Only command MAGI left. All stat and elemental MAGI work
-* Running
+  - Only command MAGI left. All stat and elemental MAGI work. May only be Heart needing coding
 * Command usage
   - Add usage counts to character sheet
   - Decrement used abilities at end of round
