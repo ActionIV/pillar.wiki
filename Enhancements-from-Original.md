@@ -5,6 +5,7 @@
 * If paralyzed or asleep, AGL = 0
 * No Race bonus to gun and cannon damage for Robots
 * Bows add Str as a random component to damage
+* Initiative factors in weight (Defense - Strength) to provide more value to Str
 
 # Considerations
 * Ranged group attacks never miss and can't be blocked. Should this be changed?
@@ -14,3 +15,4 @@
 * STR weapons use STR for accuracy
 * STR reqs on armor
 * Accessories as a human benefit (due to inventory space)
+* Add "light" effect to Armor to reduce its weight for initiative purposes
