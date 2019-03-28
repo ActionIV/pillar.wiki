@@ -1,6 +1,7 @@
 ## v1.0
 * End battle calculations (gold, meat, stats, skills)
   - Meat and item drops are 20% base chance + 1% for each monster in a group. Gold would not drop (for that group) in these cases
+  - Use posts 12-18 in "Bug Fixes!" thread as a guide for how to avoid propagating bugs
 * Missing combat sets from existing target types
   - Martial Arts
   - Rolling hit on some Ranged Group attacks
