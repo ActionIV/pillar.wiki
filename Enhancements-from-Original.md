@@ -6,6 +6,8 @@
 * No Race bonus to gun and cannon damage for Robots
 * Bows add Str as a random component to damage
 * Initiative factors in weight (Defense - Strength) to provide more value to Str
+* Improved growth rates for humans and mutants
+* Multiple effects allowed for an ability
 
 # Considerations
 * Ranged group attacks never miss and can't be blocked. Should this be changed?
@@ -20,3 +22,4 @@
 * Multiple stat increases per battle
   - Should allow skill + HP in any case
   - For stats, should it be one at a time? Any number that were used in the battle? More than 1 pt per battle?
+* Give humans some kind of trait. Perhaps a race bonus to all rolls?
