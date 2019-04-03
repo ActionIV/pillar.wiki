@@ -1,15 +1,14 @@
 ## v1.0
-* End battle calculations (gold, meat, stats, skills)
-  - Meat and item drops are 20% base chance + 1% for each monster in a group. Gold would not drop (for that group) in these cases
-  - Use posts 12-18 in "Bug Fixes!" thread as a guide for how to avoid propagating bugs
 * Missing combat sets from existing target types
   - Martial Arts
   - Rolling hit on some Ranged Group attacks
 * Dealing with Effects column (Erase, Steal, Critical)
-* Command usage
+* Character Sheet updates
   - Add usage counts to character sheet
   - Decrement used abilities at end of round
   - Seems enemies don't decrement skills when used. Probably okay to leave as-is
+  - Post-battle calculations (stats/skills gained, gold, etc.)
+  - Current HP to Players sheet for tracking between battles?
 * Bugs
   - Confused character erects a shield barrier if a shield is the confused command prior to regaining sanity in that round. Comes from changing logic to allow barriers to occur at the beginning of a round instead of upon acting
     * Add a flag to ensure actor is not confused to barrier logic. If confused, no barrier
