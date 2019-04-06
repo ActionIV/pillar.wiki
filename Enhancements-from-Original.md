@@ -8,6 +8,7 @@
 * Initiative factors in weight (Defense - Strength) to provide more value to Str
 * Improved growth rates for humans and mutants
 * Multiple effects allowed for an ability
+* Some non-Magic group attacks now roll to hit against each enemy in the group (e.g. SMG)
 
 # Considerations
 * Ranged group attacks never miss and can't be blocked. Should this be changed?
