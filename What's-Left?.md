@@ -1,7 +1,6 @@
 ## v1.0
 * Missing combat sets from existing target types
   - Martial Arts
-  - Rolling hit on some Ranged Group attacks
 * Dealing with Effects column (Erase, Steal, Critical)
   - Need to revisit abilities like SunBurst to only affect a given family (e.g. Undead)
 * Character Sheet updates
