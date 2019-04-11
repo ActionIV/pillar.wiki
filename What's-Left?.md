@@ -3,12 +3,10 @@
   - Martial Arts
 * Dealing with Effects column (Erase, Steal, Critical)
   - Need to revisit abilities like SunBurst to only affect a given family (e.g. Undead)
-* Character Sheet updates
-  - Add usage counts to character sheet
-  - Decrement used abilities at end of round
-  - Seems enemies don't decrement skills when used. Probably okay to leave as-is
+* Character Sheet updates in Excel
+  - Skill usage
   - Post-battle calculations (stats/skills gained, gold, etc.)
-  - Current HP to Players sheet for tracking between battles?
+  - Current HP on Players sheet
 * Bugs
   - Confused character erects a shield barrier if a shield is the confused command prior to regaining sanity in that round. Comes from changing logic to allow barriers to occur at the beginning of a round instead of upon acting
     * Add a flag to ensure actor is not confused to barrier logic. If confused, no barrier
