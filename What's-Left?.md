@@ -3,6 +3,9 @@
   - Martial Arts
 * Dealing with Effects column (Erase, Steal, Critical)
   - Need to revisit abilities like SunBurst to only affect a given family (e.g. Undead)
+* Print status line at end of each round for GM assessment purposes
+* Allow for command changing between rounds
+  - Prompt for which player, which command, which target
 * Character Sheet updates in Excel
   - Skill usage
   - Post-battle calculations (stats/skills gained, gold, etc.)
@@ -15,7 +18,7 @@
   - Ordering on Allies and All Enemies is based on initiative (sorted combatants list), not on presentation (party order and enemy groupings)
 
 ## v1.1
-* Allow for reloading battles mid-sim. This will facilitate changing commands (and participants) between rounds and without needing to exit the sim entirely
+* Allow for reloading battles mid-sim. This will facilitate changing multiple commands (and participants) between rounds and without needing to exit the sim entirely
 * Monster evolution calculator
 * Throw error if player uses an ability with 0 uses
 * Consider adding a block property to the Actor class that is set when a shield or blocking skill is used. Check would then be against a defender stat instead of needing to dig through command logic during another character's turn. It would reset at the end of a round
