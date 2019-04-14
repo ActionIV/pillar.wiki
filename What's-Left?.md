@@ -6,10 +6,6 @@
 * Print status line at end of each round for GM assessment purposes
 * Allow for command changing between rounds
   - Prompt for which player, which command, which target
-* Character Sheet updates in Excel
-  - Skill usage
-  - Post-battle calculations (stats/skills gained, gold, etc.)
-  - Current HP on Players sheet
 * Bugs
   - Confused character erects a shield barrier if a shield is the confused command prior to regaining sanity in that round. Comes from changing logic to allow barriers to occur at the beginning of a round instead of upon acting
     * Add a flag to ensure actor is not confused to barrier logic. If confused, no barrier
