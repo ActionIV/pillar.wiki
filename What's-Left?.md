@@ -1,6 +1,4 @@
 ## v1.0
-* Missing combat sets from existing target types
-  - Martial Arts
 * Dealing with Effects column (Erase, Steal, Critical)
   - Need to revisit abilities like SunBurst to only affect a given family (e.g. Undead)
 * Print status line at end of each round for GM assessment purposes
