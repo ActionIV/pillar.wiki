@@ -1,6 +1,7 @@
 ### BUGS
 * Group attack "missed" message does not count misses from rolls that don't hit (lines 857-858)
 * Group damage is not going front-to-back; it is going against initiative score (line 943)
+  - FIX:  Capture position from target.position after running frontOfGroup. Add "and combatants[who].position ==" logic to line 943. Increment position after incrementing num_hits
 * Remove debug message in affectStat function
 * Make affectStat work for stats that aren't AGL
 
