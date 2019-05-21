@@ -1,11 +1,14 @@
 ### BUGS
-* Group attack "missed" message does not count misses from rolls that don't hit (lines 857-858)
-* Group damage is not going front-to-back; it is going against initiative score (line 943)
-  - FIX:  Capture position from target.position after running frontOfGroup. Add "and combatants[who].position ==" logic to line 943. Increment position after incrementing num_hits
-* Remove debug message in affectStat function
-* Make affectStat work for stats that aren't AGL
+
 
 ### IMPROVEMENTS
 * Why is the "GOOD" status being printed? Is it just to avoid printing an empty list? Can't I just use .empty() to see if the list is empty and skip printing?
 * Should Group damage and Group status inflictions follow the same approach, meaning they are applied against those hit instead of front-to-back?
 * Make group attacks a little more distinct from Single target attacks
+
+### FIXED BUGS
+* Group attack "missed" message does not count misses from rolls that don't hit (lines 857-858)
+* Group damage is not going front-to-back; it is going against initiative score (line 943)
+  - FIX:  Capture position from target.position after running frontOfGroup. Add "and combatants[who].position ==" logic to line 943. Increment position after incrementing num_hits
+* Remove debug message in affectStat function
+* Make affectStat work for stats that aren't AGL
