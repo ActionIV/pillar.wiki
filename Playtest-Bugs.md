@@ -1,5 +1,5 @@
 ### BUGS
-
+* Need mid-battle position change as an action
 
 ### IMPROVEMENTS
 * Why is the "GOOD" status being printed? Is it just to avoid printing an empty list? Can't I just use .empty() to see if the list is empty and skip printing?
