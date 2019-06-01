@@ -7,6 +7,7 @@
 * Make group attacks a little more distinct from Single target attacks
 * Add Variant skill to each monster family, allowing a roll to gain one of them when a player transforms into it
 * Consider random stat boost to Monsters, perhaps +1-3 in each stat when transforming?
+* **Pre-battle Healing**:  Create module for healing. If in Python (probably preferred), bring in Players sheet and ask for Healing command (and healer in case of a spell). May be easier to create a pre-battle healing sheet in Battle Log. Output into text file the Character Name and Current HP, printing all commands used by the end
 
 ### FIXED BUGS
 * Group attack "missed" message does not count misses from rolls that don't hit (lines 857-858)
