@@ -16,3 +16,4 @@
   - Spreadsheet now does the work
 * Split Family into its own field on the "Weapon" sheet?
   - Similarly, allow for multi-element attacks? [Already can using the "contains" string logic with some rewriting]
+* Create variables for all static values (e.g. Race Bonus) to improve future update capability
