@@ -17,3 +17,16 @@
 * Split Family into its own field on the "Weapon" sheet?
   - Similarly, allow for multi-element attacks? [Already can using the "contains" string logic with some rewriting]
 * Create variables for all static values (e.g. Race Bonus) to improve future update capability
+
+## Sticky Notes
+* Add MAGI to stat growth formula?
+* Change Healing AI to target most injured enemy? May be able to reuse frontOfGroup framework, but using current_HP
+* Make buffs that target a whole group? Would make some enemies far more dangerous without buffing players
+* Count meat eaten in some way? DS levels, too?
+* Rebuild Classes to use all instantiation logic like I did for the Command class
+* Add 20% of shield's Block chance to the chance of that player being targeted?
+* Adding enemies mid-battle disrupts the printing order. See "Populate Combatants" for the right logic
+* Regen needs to happen before poison to avoid killing since they are effectively happening at the same time
+* Should Regen look for highest percentage among skills that grant it in the case of multiple instances?
+* Add a resistance check to affectStat
+* Player attacks can target nothing at the beginning of a round. Is that okay?
