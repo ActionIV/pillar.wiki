@@ -3,10 +3,8 @@
 
 ### IMPROVEMENTS TO MAKE
 * Add more try-except statements to avoid explosions due to incorrect commands/targets
-* Should Group damage and Group status inflictions follow the same approach, meaning they are applied against those hit instead of front-to-back?
 * Add Variant skill to each monster family, allowing a roll to gain one of them when a player transforms into it
 * Consider random stat boost to Monster PCs, perhaps +1-3 in each stat when transforming?
-* **Pre-battle Healing**:  Create module for healing. If in Python (probably preferred), bring in Players sheet and ask for Healing command (and healer in case of a spell). May be easier to create a pre-battle healing sheet in Battle Log. Output into text file the Character Name and Current HP, printing all commands used by the end
 
 ### FIXED BUGS / IMPROVEMENTS MADE
 * Stopped printing "GOOD" status and changed code to look for an empty characterStatus() when looking for a character in GOOD condition
